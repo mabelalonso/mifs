@@ -1,6 +1,6 @@
 ﻿services:
   server:
-    container_name: listarec
+    container_name: mifs
     build: .
     tty: true
     stdin_open: true
